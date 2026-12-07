@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook 1",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-01.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "MacBook 2",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-02.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "MacBook 3",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-03.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "MacBook 4",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-04.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "MacBook 5",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-05.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "MacBook 6",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-06.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "MacBook 7",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-07.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "MacBook 8",
+    "category": "MacBooks",
+    "price": 1500000,
+    "image": "assets/product-08.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Apple Mac Mini",
+    "category": "Desktops",
+    "price": 1700000,
+    "image": "assets/product-09.webp"
+  },
+  {
+    "id": 10,
+    "name": "Computer Screen / Monitor",
+    "category": "Monitors",
+    "price": 1300000,
+    "image": "assets/product-10.webp"
+  }
+]
